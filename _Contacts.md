@@ -1,0 +1,16 @@
+- Bernarndo 
+   - 51
+- Fernando
+  -
+- Guilherme
+  -
+- João A.
+  -
+- João P.
+  -
+- Lizy
+  - 51 995 484 170
+  - Discord: LizyPk#
+- Rafael
+  -
+
